@@ -1,0 +1,15 @@
+2026-04-06 20:33:38,718 INFO root Logging to C:\Users\user\Desktop\IIMT 3688\iimt3688 assignment 4\output.txt and console
+2026-04-06 20:33:41,142 INFO pipeline Loaded checkpoint from checkpoint.json (2 stages)
+2026-04-06 20:33:41,148 INFO pipeline status=skipped stage=stage_0 msg="already completed"
+2026-04-06 20:33:41,148 INFO pipeline status=skipped stage=stage_1 msg="already completed"
+2026-04-06 20:33:41,148 INFO root Pipeline finished; 2 stage(s) in checkpoint.
+2026-04-06 20:33:56,508 INFO root Logging to C:\Users\user\Desktop\IIMT 3688\iimt3688 assignment 4\output.txt and console
+2026-04-06 20:33:58,651 INFO pipeline status=started stage=stage_0
+2026-04-06 20:33:59,716 INFO httpx HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-04-06 20:34:05,986 INFO root OpenAI API usage: {'prompt_tokens': 121, 'completion_tokens': 217, 'total_tokens': 338, 'cached_prompt_tokens': 0}
+2026-04-06 20:34:06,025 INFO pipeline status=completed stage=stage_0
+2026-04-06 20:34:06,025 INFO pipeline status=started stage=stage_1
+2026-04-06 20:34:06,224 INFO httpx HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-04-06 20:34:16,294 INFO root OpenAI API usage: {'prompt_tokens': 332, 'completion_tokens': 378, 'total_tokens': 710, 'cached_prompt_tokens': 0}
+2026-04-06 20:34:16,353 INFO pipeline status=completed stage=stage_1
+2026-04-06 20:34:16,353 INFO root Pipeline finished; 2 stage(s) in checkpoint.
